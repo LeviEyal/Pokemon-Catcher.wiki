@@ -1,7 +1,7 @@
 
-**********************************_functions implements_**********************************”
+# **********************************_functions implements_**********************************”
 
-*********_NodeData classs function:_*********
+# *********_NodeData classs function:_*********
 
 
 The first class is called "NodeData Class".
@@ -115,7 +115,7 @@ In this class we will perform the following steps:
     public String toString();
     
     
-*********_DWGraph_DS classs function:_*********
+# *********_DWGraph_DS classs function:_*********
     
 The second class is called "_DWGraph_DS Class".
 This class represents all Vertexes which are what make our graph.
@@ -257,7 +257,7 @@ In this class we will perform the following steps:
         public String toString();
     
 
-*********_DWGraph_Algo class function:_*********
+# *********_DWGraph_Algo class function:_*********
 
 
 The third class is called "DWGraph_Algo Class".
@@ -394,7 +394,7 @@ In this class we will perform the following steps:
     
     
 
-*********_EdgeData classs function:_*********
+# *********_EdgeData classs function:_*********
 
 
 The fourth class is called "EdgeData Class".
@@ -468,7 +468,7 @@ In this class we will perform the following steps:
 
 
 
-*********_EdgeLocation classs function:_*********
+# *********_EdgeLocation classs function:_*********
 
 The fifth class is called "EdgeLocation Class".
 We implement the interface "edge_location" in the code "EdgeLocation" to perform different locations of edges in the graphs.
@@ -489,7 +489,7 @@ In this class we will perform the following steps:
     @Override
     public double getRatio();
 
-*********_GeoLocation classs function:_*********
+# *********_GeoLocation classs function:_*********
 
 
 The sixth class is called "GeoLocation Class".
