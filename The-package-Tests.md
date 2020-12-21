@@ -1,7 +1,7 @@
 
 # **********************************_functions implements_**********************************”
 
-#Tests for part 1  of the project
+#Tests for the part 1  of the project
 
 ## *********DWGraph_AlgoTest classs function:_*********
 
@@ -311,7 +311,7 @@ This class tests the class of GeoLocation
 This class presents the distance between every two vertex
 
     /**
-     * This constructor receives a graph and two vertexes.
+     * This constructor receives a graph and two vertex.
      * It provides the distance between src to test and the sum of the weights of the edges
      * */
     public graph_data(directed_weighted_graph g, int src, int dest);
@@ -419,7 +419,7 @@ This class tests the class of NodeData
 
 
 
-#Tests for part 2 of the project
+#Tests for the part 2 of the project
 
 ## *********Config classs function:_*********
 
@@ -431,7 +431,7 @@ This class tests the class of Agent
 
  /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the constructor function for the class Agent
      * */
     @Test
@@ -439,7 +439,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getSrcNode function for the class Agent
      * */
     @Test
@@ -447,7 +447,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setCurrNode function for the class Agent
      * */
     @Test
@@ -455,7 +455,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getID function for the class Agent
      * */
     @Test
@@ -463,7 +463,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setID function for the class Agent
      * */
     @Test
@@ -471,7 +471,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contain the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getNextNode function for the class Agent
      * */
     @Test
@@ -479,7 +479,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contain the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setNextNode function for the class Agent
      * */
     @Test
@@ -487,7 +487,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getSpeed function for the class Agent
      * */
     @Test
@@ -495,7 +495,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setSpeed function for the class Agent
      * */
     @Test
@@ -503,7 +503,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getValue function for the class Agent
      * */
     @Test
@@ -511,15 +511,15 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
-     * This functions tests the set money function for the class Agent
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
+     * This functions tests the setMoney function for the class Agent
      * */
     @Test
     void setMoney();
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the get_curr_fruit function for the class Agent
      * */
     @Test
@@ -527,7 +527,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the set_curr_fruit function for the class Agent
      * */
     @Test
@@ -535,7 +535,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getLocation function for the class Agent
      * */
     @Test
@@ -543,7 +543,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setLocation function for the class Agent
      * */
     @Test
@@ -551,7 +551,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contain the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the get_curr_edge function for the class Agent
      * */
     @Test
@@ -559,7 +559,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getQ function for the class Agent
      * */
     @Test
@@ -567,7 +567,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setQ function for the class Agent
      * */
     @Test
@@ -575,7 +575,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the update function for the class Agent
      * */
     @Test
@@ -584,7 +584,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the isMoving function for the class Agent
      * */
     @Test
@@ -593,7 +593,7 @@ This class tests the class of Agent
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the toString1 function for the class Agent
      * */
     @Test
@@ -606,7 +606,7 @@ This class tests the class of Arena
 
 /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the constructor function for the class Arena
      * */
     @Test
@@ -614,7 +614,7 @@ This class tests the class of Arena
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getAgents function for the class Arena
      * */
     @Test
@@ -630,7 +630,7 @@ This class tests the class of Arena
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the getPokemons function for the class Arena
      * */
     @Test
@@ -638,7 +638,7 @@ This class tests the class of Arena
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setPokemons function for the class Arena
      * */
     @Test
@@ -646,15 +646,15 @@ This class tests the class of Arena
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
-     * This functions tests the Geograph function for the class Arena
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
+     * This functions tests the getGraph function for the class Arena
      * */
     @Test
     void getGraph();
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the setGraph function for the class Arena
      * */
     @Test
@@ -662,7 +662,7 @@ This class tests the class of Arena
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the get_info function for the class Arena
      * */
     @Test
@@ -670,7 +670,7 @@ This class tests the class of Arena
 
     /**
      * We are running by array, this array contains paths for all levels.
-     * we import JSON files and create objects from them, that contains the information regarding the rules of the game
+     * we import Json files and create objects from them, that contain the information regarding the rules of the game
      * This functions tests the set_info function for the class Arena
      * */
     @Test
@@ -853,7 +853,6 @@ This class tests the class of pokemon
     @Test
     void testEquals();
 
-## *********NodeDataTest classs function:_*********
 
 
 
